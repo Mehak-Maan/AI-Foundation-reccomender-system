@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+debug_crop.py
+debug_overlay.py
+debug_*.png
+.env
+.venv/
+venv/
